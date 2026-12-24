@@ -11,5 +11,10 @@
     "db:migrate": "corepack pnpm --filter @work-rodion/api db:migrate",
     "db:seed-admin": "corepack pnpm --filter @work-rodion/api db:seed-admin",
     "auth:hash-password": "corepack pnpm --filter @work-rodion/api auth:hash-password"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "6.4.6"
+    }
   }
 }
